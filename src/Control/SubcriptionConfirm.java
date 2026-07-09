@@ -4,6 +4,7 @@
  */
 package Control;
 import static Control.CheckingBal.loadBalance;
+import static Control.ClearScreen.clearScreen;
 import static Control.ConfirOfExit.wannaRegAgain;
 import static Control.Exit.exitProgram;
 import static Control.Scan.scanner;
@@ -15,6 +16,7 @@ import static Control.Scan.scanner;
 public class SubcriptionConfirm {
      public static void subcriptionConfirmation(String promo, int price, int day) {
         while (true) {
+            clearScreen();
             System.out.println("-> Get " + promo + " good for" + day + " Day(s) for only P" + price + " <-");
             System.out.println("    [1] Subcribe");
             System.out.println("    [2] Back");

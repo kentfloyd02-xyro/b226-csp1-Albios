@@ -12,7 +12,7 @@ import static View.Main.mainMenu;
 public class CheckingBal {
     public static double loadBalance = 1000.0;
      public static void checkBalance() {
-        System.out.println("\nCurrent Load Balance: ₱" + loadBalance);
+        System.out.println("\nCurrent Load Balance: P\n" + loadBalance);
         mainMenu();
     }
 }

@@ -6,7 +6,7 @@ package Model;
 import static Control.SubcriptionConfirm.subcriptionConfirmation;
 import static Control.ClearScreen.clearScreen;
 import static View.Main.mainMenu;
-import static Model.Scan.scanner;
+import static Control.Scan.scanner;
 /**
  *
  * @author ktagl
@@ -33,7 +33,7 @@ public class CallPromo {
                         subcriptionConfirmation("7-Day CALL Promo", 99, 7);
                         break;
                     case 3:
-                        subcriptionConfirmation("1-Day CALL Promo", 149, 20);
+                        subcriptionConfirmation("30-Day CALL Promo", 149, 30);
                         break;
                     case 4:
                         mainMenu();

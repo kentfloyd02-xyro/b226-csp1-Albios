@@ -6,7 +6,7 @@ package Model;
 import static Control.SubcriptionConfirm.subcriptionConfirmation;
 import static Control.ClearScreen.clearScreen;
 import static View.Main.mainMenu;
-import static Model.Scan.scanner;
+import static Control.Scan.scanner;
 /**
  *
  * @author ktagl
