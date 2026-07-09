@@ -16,9 +16,9 @@ public class UnliData {
         while (true) {
             clearScreen();
             System.out.println("---UNLI DATA PROMOS---");
-            System.out.println("    [1] 7days for ₱99");
-            System.out.println("    [2] 15days for ₱149");
-            System.out.println("    [3] 30days for ₱299");
+            System.out.println("    [1] 7days for P99");
+            System.out.println("    [2] 15days for P149");
+            System.out.println("    [3] 30days for P299");
             System.out.println("    [4] Back");
 
             try {

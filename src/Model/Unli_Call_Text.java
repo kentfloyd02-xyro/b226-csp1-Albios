@@ -16,9 +16,9 @@ public class Unli_Call_Text {
         while (true) {
             clearScreen();
             System.out.println("---UNLI CALL & TEXT PROMOS---");
-            System.out.println("    [1] 3days for ₱99");
-            System.out.println("    [2] 7days for ₱149");
-            System.out.println("    [3] 30days for ₱299");
+            System.out.println("    [1] 3days for P99");
+            System.out.println("    [2] 7days for P149");
+            System.out.println("    [3] 30days for P299");
             System.out.println("    [4] Back");
 
             try {

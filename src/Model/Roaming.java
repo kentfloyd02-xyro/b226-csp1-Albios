@@ -16,9 +16,9 @@ public class Roaming {
         while (true) {
             clearScreen();
             System.out.println("---ROAMING PROMOS---");
-            System.out.println("    [1] 1days for ₱299");
-            System.out.println("    [2] 3days for ₱550");
-            System.out.println("    [3] 7days for ₱999");
+            System.out.println("    [1] 1days for P299");
+            System.out.println("    [2] 3days for P550");
+            System.out.println("    [3] 7days for P999");
             System.out.println("    [4] Back");
 
             try {

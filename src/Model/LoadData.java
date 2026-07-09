@@ -16,10 +16,10 @@ public class LoadData {
         while (true) {
             clearScreen();
             System.out.println("---LOAD DATA PROMOS---");
-            System.out.println("    [1] 3days for ₱20");
-            System.out.println("    [2] 7days for ₱50");
-            System.out.println("    [3] 15days for ₱99");
-            System.out.println("    [4] 30days for ₱199");
+            System.out.println("    [1] 3days for P20");
+            System.out.println("    [2] 7days for P50");
+            System.out.println("    [3] 15days for P99");
+            System.out.println("    [4] 30days for P199");
             System.out.println("    [5] Back");
 
             try {
